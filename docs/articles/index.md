@@ -2,7 +2,10 @@
 
 ### All vignettes
 
+- [Mira Devgan - BST 260 Final
+  Project](https://github.com/vjcitn/bst260project-template/articles/finalprojectfile.md):
 - [Instructions for BST260 projects,
   2026](https://github.com/vjcitn/bst260project-template/articles/instructions.md):
+- [proposal](https://github.com/vjcitn/bst260project-template/articles/proposal.md):
 - [Stubs for BST260 projects,
   2026](https://github.com/vjcitn/bst260project-template/articles/stubs.md):
