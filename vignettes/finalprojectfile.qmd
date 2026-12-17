@@ -425,3 +425,9 @@ The RAND State Firearm Law Database provides a way to describe how recorded rest
 Together, these analyses describe two different aspects of firearm-related patterns across the United States. The CDC analysis demonstrates substantial geographic variation in firearm mortality rates, as well as an overall increase in the average state-level rate during the time period, followed by a decline after 2021. The RAND analysis demonstrates that restrictive firearm law entries account for the majority of recorded legislative changes, although the relative balance of restrictive and permissive entries varies considerably across states.
 
 These findings provide complementary context for understanding firearm policy and firearm mortality in the United States. The two datasets were analyzed separately, but a super interesting future project would be to compare the results from both datasets, trying to infer whether firearm mortality and firearm laws are related (the analysis would of course need to be done with caution and with confounding and batch effects in mind).
+
+# Sources
+
+Kalesan et al. (2016): `[@kalesan2016]`
+
+Schell et al. (2020): `[@schell2020]`
