@@ -879,3 +879,9 @@ compare the results from both datasets, trying to infer whether firearm
 mortality and firearm laws are related (the analysis would of course
 need to be done with caution and with confounding and batch effects in
 mind).
+
+## Sources
+
+Kalesan et al. (2016): `[@kalesan2016]`
+
+Schell et al. (2020): `[@schell2020]`
